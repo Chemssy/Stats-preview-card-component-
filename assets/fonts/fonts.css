@@ -1,0 +1,25 @@
+@font-face {
+    font-family: 'Inter';
+    src: url(./Inter/static/Inter_24pt-Regular.woff2);
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+}
+
+
+@font-face {
+    font-family: 'Inter';
+    src: url(./Inter/static/Inter_24pt-Bold.woff2);
+    font-style: normal;
+    font-display: swap;
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'LexendDeca';
+    src: url(./Lexend_Deca/static/LexendDeca-Regular.woff2);
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+}
+
